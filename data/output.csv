@@ -1,0 +1,7 @@
+name,email_address,age,city,salary
+John Doe, john@example.com, 30, New York, 50000
+Jane Smith, jane@example.com, 25, Boston, 60000
+Bob Wilson, , 35, Chicago, 70000
+Alice Brown, alice@example.com, 28, Seattle, 
+Charlie Davis, charlie@example.com, 32, Austin, 80000
+Eve Miller, eve@example.com, 29, Denver, 55000
